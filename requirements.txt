@@ -1,0 +1,49 @@
+# Python dependencies for the Youtube-Videos animation/visualization code.
+#
+# Install (Cloud Agent uses --break-system-packages on the system interpreter):
+#   pip install -r requirements.txt
+#
+# System packages required by manim (installed via apt in the environment):
+#   libcairo2-dev libpango1.0-dev pkg-config ffmpeg build-essential python3-dev
+#
+# NOTE on dependencies that are NOT installable from public indexes:
+#   * artemutils        - the author's private utility package
+#                         (`from artemutils.colormaps import get_colormap, ...`).
+#                         Notebooks/scripts that import it need it provided separately.
+#                         The root-level AK_animation_utils.py mirrors much of it.
+#   * bpy / BlenderRat  - the blender_*.py scripts run inside Blender's bundled
+#                         Python interpreter, not this environment.
+
+# --- Core scientific stack ---
+numpy
+scipy
+matplotlib
+seaborn
+pandas
+networkx
+Pillow
+scikit-learn
+shapely
+numba
+tqdm
+cmasher
+termcolor
+
+# --- Animation / rendering ---
+manim
+
+# --- Jupyter (notebooks are the primary development surface) ---
+jupyter
+notebook
+ipykernel
+nbconvert
+ipython
+
+# --- Neuroscience simulation / analysis ---
+ratinabox
+neo
+elephant
+quantities
+
+# --- 3D volume viewer used by "Brain Criticality/Ising model.ipynb" (GUI, needs a Qt backend + display) ---
+napari
